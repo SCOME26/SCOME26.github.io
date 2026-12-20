@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SCOME | Información, Proyectos y Recursos</title>
+  <meta name="description" content="Página informativa oficial de SCOME: quiénes somos, trabajos, galería y documentos." />
+
+  <!-- Fuente moderna desde Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Hoja de estilos -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ================= BARRA DE NAVEGACIÓN ================= -->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <!-- Puedes reemplazar el span por un <img src="assets/img/logo.png" alt="Logo SCOME"> -->
+      <a href="#inicio" class="nav__logo">
+        <span class="nav__logo-badge">SC</span>
+        <span>SCOME</span>
+      </a>
+
+      <ul class="nav__menu" id="nav-menu">
+        <li><a href="#inicio" class="nav__link">Inicio</a></li>
+        <li><a href="#nosotros" class="nav__link">Nosotros</a></li>
+        <li><a href="#trabajos" class="nav__link">Trabajos</a></li>
+        <li><a href="#galeria" class="nav__link">Galería</a></li>
+        <li><a href="#documentos" class="nav__link">Documentos</a></li>
+        <li><a href="#contacto" class="nav__link nav__link--cta">Contacto</a></li>
+      </ul>
+
+      <!-- Botón menú móvil -->
+      <button class="nav__toggle" id="nav-toggle" aria-label="Abrir menú" aria-expanded="false">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ================= PORTADA / HERO ================= -->
+    <section class="hero" id="inicio">
+      <div class="container hero__container">
+        <div class="hero__content">
+          <span class="hero__tag">Organización • Educación • Comunidad</span>
+          <h1 class="hero__title">Bienvenidos a <span>SCOME</span></h1>
+          <p class="hero__description">
+            Espacio informativo dedicado a compartir nuestra labor, proyectos, registros fotográficos y documentación oficial abierta a toda la comunidad.
+          </p>
+          <div class="hero__actions">
+            <a href="#nosotros" class="btn btn--primary">Conócenos</a>
+            <a href="#documentos" class="btn btn--outline">Ver documentos</a>
+          </div>
+        </div>
+
+        <div class="hero__media">
+          <!-- Reemplaza src por tu foto principal, ej: assets/img/portada.jpg -->
+          <img
+            src="https://placehold.co/640x480/0f4c81/ffffff?text=Foto+Principal+SCOME"
+            alt="Equipo de SCOME en actividad"
+            class="hero__img"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SOBRE NOSOTROS ================= -->
+    <section class="section" id="nosotros">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__subtitle">Nuestra identidad</span>
+          <h2 class="section__title">Sobre SCOME</h2>
+          <p class="section__description">
+            Aquí puedes colocar una introducción general sobre qué es SCOME, cuándo se fundó y cuál es su propósito principal.
+          </p>
+        </div>
+
+        <div class="about__grid">
+          <article class="card about__card">
+            <div class="about__icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10"></circle>
+                <path d="M12 16v-4"></path>
+                <path d="M12 8h.01"></path>
+              </svg>
+            </div>
+            <h3>¿Quiénes somos?</h3>
+            <p>
+              Somos una organización comprometida con la formación, el trabajo colaborativo y el desarrollo de iniciativas de impacto en nuestra área.
+            </p>
+          </article>
+
+          <article class="card about__card">
+            <div class="about__icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+              </svg>
+            </div>
+            <h3>Misión</h3>
+            <p>
+              Impulsar proyectos educativos, talleres y espacios de participación que fortalezcan las capacidades de nuestros miembros y la comunidad.
+            </p>
+          </article>
+
+          <article class="card about__card">
+            <div class="about__icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                <circle cx="12" cy="12" r="3"></circle>
+              </svg>
+            </div>
+            <h3>Visión</h3>
+            <p>
+              Consolidarnos como un referente organizacional transparente, activo e innovador, generando cambios positivos y sostenibles a largo plazo.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TRABAJOS / PROYECTOS ================= -->
+    <section class="section section--alt" id="trabajos">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__subtitle">Lo que hacemos</span>
+          <h2 class="section__title">Nuestros Trabajos</h2>
+          <p class="section__description">
+            Proyectos, campañas y actividades desarrolladas por SCOME.
+          </p>
+        </div>
+
+        <!-- Filtros por categoría (funcionarán con script.js) -->
+        <div class="filter-tabs" id="work-filters">
+          <button class="filter-btn active" data-filter="todos">Todos</button>
+          <button class="filter-btn" data-filter="talleres">Talleres</button>
+          <button class="filter-btn" data-filter="campanas">Campañas</button>
+          <button class="filter-btn" data-filter="investigacion">Investigación</button>
+        </div>
+
+        <div class="works__grid" id="works-grid">
+          <!-- Trabajo 1 -->
+          <article class="card work__card" data-category="talleres">
+            <img
+              src="https://placehold.co/600x360/1e6091/ffffff?text=Trabajo+1"
+              alt="Título del trabajo 1"
+              class="work__img"
+            />
+            <div class="work__body">
+              <div class="work__meta">
+                <span class="badge">Talleres</span>
+                <span class="work__date">Marzo 2025</span>
+              </div>
+              <h3 class="work__title">Nombre del Proyecto o Taller 1</h3>
+              <p class="work__text">
+                Breve descripción del objetivo, participantes y resultados obtenidos en esta actividad.
+              </p>
+            </div>
+          </article>
+
+          <!-- Trabajo 2 -->
+          <article class="card work__card" data-category="campanas">
+            <img
+              src="https://placehold.co/600x360/168aad/ffffff?text=Trabajo+2"
+              alt="Título del trabajo 2"
+              class="work__img"
+            />
+            <div class="work__body">
+              <div class="work__meta">
+                <span class="badge">Campañas</span>
+                <span class="work__date">Febrero 2025</span>
+              </div>
+              <h3 class="work__title">Campaña Informativa Comunitaria</h3>
+              <p class="work__text">
+                Resumen de la campaña realizada, alcance alcanzado y material generado por el equipo.
+              </p>
+            </div>
+          </article>
+
+          <!-- Trabajo 3 -->
+          <article class="card work__card" data-category="investigacion">
+            <img
+              src="https://placehold.co/600x360/184e77/ffffff?text=Trabajo+3"
+              alt="Título del trabajo 3"
+              class="work__img"
+            />
+            <div class="work__body">
+              <div class="work__meta">
+                <span class="badge">Investigación</span>
+                <span class="work__date">Enero 2025</span>
+              </div>
+              <h3 class="work__title">Estudio y Publicación Anual</h3>
+              <p class="work__text">
+                Descripción del trabajo académico o informe colaborativo desarrollado junto a nuestros integrantes.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= GALERÍA DE FOTOS ================= -->
+    <section class="section" id="galeria">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__subtitle">Momentos SCOME</span>
+          <h2 class="section__title">Galería de Fotos</h2>
+          <p class="section__description">
+            Haz clic en cualquier imagen para verla en tamaño completo.
+          </p>
+        </div>
+
+        <div class="gallery__grid">
+          <!-- Para agregar tus fotos, reemplaza el src por assets/img/foto1.jpg -->
+          <figure class="gallery__item">
+            <img
+              src="https://placehold.co/600x450/0f4c81/ffffff?text=Foto+1"
+              alt="Jornada de integración SCOME"
+              class="gallery__img"
+            />
+            <figcaption class="gallery__caption">Jornada de integración</figcaption>
+          </figure>
+
+          <figure class="gallery__item">
+            <img
+              src="https://placehold.co/600x450/1e6091/ffffff?text=Foto+2"
+              alt="Taller práctico con miembros"
+              class="gallery__img"
+            />
+            <figcaption class="gallery__caption">Taller práctico</figcaption>
+          </figure>
+
+          <figure class="gallery__item">
+            <img
+              src="https://placehold.co/600x450/168aad/ffffff?text=Foto+3"
+              alt="Asamblea general"
+              class="gallery__img"
+            />
+            <figcaption class="gallery__caption">Asamblea general</figcaption>
+          </figure>
+
+          <figure class="gallery__item">
+            <img
+              src="https://placehold.co/600x450/184e77/ffffff?text=Foto+4"
+              alt="Actividad en comunidad"
+              class="gallery__img"
+            />
+            <figcaption class="gallery__caption">Actividad comunitaria</figcaption>
+          </figure>
+
+          <figure class="gallery__item">
+            <img
+              src="https://placehold.co/600x450/2a6f97/ffffff?text=Foto+5"
+              alt="Ponencia y capacitación"
+              class="gallery__img"
+            />
+            <figcaption class="gallery__caption">Ponencia y capacitación</figcaption>
+          </figure>
+
+          <figure class="gallery__item">
+            <img
+              src="https://placehold.co/600x450/014f86/ffffff?text=Foto+6"
+              alt="Cierre de gestión"
+              class="gallery__img"
+            />
+            <figcaption class="gallery__caption">Cierre de actividades</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= DOCUMENTOS ================= -->
+    <section class="section section--alt" id="documentos">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__subtitle">Transparencia y archivo</span>
+          <h2 class="section__title">Documentos Oficiales</h2>
+          <p class="section__description">
+            Consulta o descarga nuestros estatutos, reglamentos, actas y guías de trabajo.
+          </p>
+        </div>
+
+        <!-- Buscador rápido de documentos -->
+        <div class="docs__search-wrap">
+          <input
+            type="search"
+            id="doc-search"
+            class="docs__search"
+            placeholder="Buscar documento por nombre o categoría..."
+            aria-label="Buscar documentos"
+          />
+        </div>
+
+        <div class="docs__list" id="docs-list">
+          <!-- Documento 1 -->
+          <article class="card doc__item">
+            <div class="doc__info">
+              <div class="doc__icon">PDF</div>
+              <div>
+                <h3 class="doc__title">Estatuto Oficial de SCOME</h3>
+                <p class="doc__meta">Normativa • Actualizado 2025 • 1.2 MB</p>
+              </div>
+            </div>
+            <!-- Cambia href por assets/docs/estatuto.pdf -->
+            <a href="assets/docs/estatuto.pdf" target="_blank" rel="noopener" class="btn btn--small">
+              Ver / Descargar
+            </a>
+          </article>
+
+          <!-- Documento 2 -->
+          <article class="card doc__item">
+            <div class="doc__info">
+              <div class="doc__icon">PDF</div>
+              <div>
+                <h3 class="doc__title">Plan de Trabajo Anual</h3>
+                <p class="doc__meta">Planificación • Periodo 2025 • 850 KB</p>
+              </div>
+            </div>
+            <a href="assets/docs/plan-trabajo.pdf" target="_blank" rel="noopener" class="btn btn--small">
+              Ver / Descargar
+            </a>
+          </article>
+
+          <!-- Documento 3 -->
+          <article class="card doc__item">
+            <div class="doc__info">
+              <div class="doc__icon">PDF</div>
+              <div>
+                <h3 class="doc__title">Memoria e Informe de Actividades</h3>
+                <p class="doc__meta">Informe • Gestión anterior • 2.4 MB</p>
+              </div>
+            </div>
+            <a href="assets/docs/memoria-actividades.pdf" target="_blank" rel="noopener" class="btn btn--small">
+              Ver / Descargar
+            </a>
+          </article>
+
+          <!-- Documento 4 -->
+          <article class="card doc__item">
+            <div class="doc__info">
+              <div class="doc__icon">DOC</div>
+              <div>
+                <h3 class="doc__title">Guía de Bienvenida para Nuevos Miembros</h3>
+                <p class="doc__meta">Manual • Recursos internos • 600 KB</p>
+              </div>
+            </div>
+            <a href="assets/docs/guia-bienvenida.pdf" target="_blank" rel="noopener" class="btn btn--small">
+              Ver / Descargar
+            </a>
+          </article>
+        </div>
+
+        <p class="docs__empty" id="docs-empty" hidden>
+          No se encontraron documentos que coincidan con tu búsqueda.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER / CONTACTO ================= -->
+  <footer class="footer" id="contacto">
+    <div class="container footer__grid">
+      <div>
+        <a href="#inicio" class="nav__logo footer__logo">
+          <span class="nav__logo-badge">SC</span>
+          <span>SCOME</span>
+        </a>
+        <p class="footer__text">
+          Organización comprometida con la formación, la transparencia y el trabajo en equipo.
+        </p>
+      </div>
+
+      <div>
+        <h4 class="footer__heading">Navegación</h4>
+        <ul class="footer__links">
+          <li><a href="#nosotros">Sobre nosotros</a></li>
+          <li><a href="#trabajos">Nuestros trabajos</a></li>
+          <li><a href="#galeria">Galería de fotos</a></li>
+          <li><a href="#documentos">Documentos</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="footer__heading">Contacto</h4>
+        <ul class="footer__links">
+          <li><a href="mailto:contacto@scome.org">contacto@scome.org</a></li>
+          <li><a href="#" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="#" target="_blank" rel="noopener">Facebook / LinkedIn</a></li>
+          <li>Ciudad, País</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <div class="container">
+        <p>&copy; <span id="year"></span> SCOME. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= VISOR DE FOTOS (LIGHTBOX) ================= -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox__close" id="lightbox-close" aria-label="Cerrar imagen">&times;</button>
+    <div class="lightbox__content">
+      <img src="" alt="" id="lightbox-img" class="lightbox__img" />
+      <p id="lightbox-caption" class="lightbox__caption"></p>
+    </div>
+  </div>
+
+  <!-- Archivo JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
